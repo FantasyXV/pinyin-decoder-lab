@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="450" viewBox="0 0 920 450" role="img" aria-labelledby="title about">
+<title id="title">A ticket, four ways to choose the last syllable</title>
+<desc id="about">The two input limits count complete sequences. Context ranks piao first, then second, then third as more alternatives enter.</desc>
+<rect width="920" height="450" rx="10" fill="#132336"/>
+<rect x="12" y="12" width="896" height="426" rx="7" fill="#fffaf0"/>
+<g font-family="Arial, sans-serif">
+<path d="M738 20V430" stroke-dasharray="4 6" stroke="#a49f91" stroke-width="1.5"/>
+<path d="M722 12a16 16 0 0 0 32 0 M722 438a16 16 0 0 1 32 0" fill="#132336"/>
+<text x="43" y="53" font-size="15" fill="#aa4117" font-weight="700" text-anchor="start">MANDARIN    /    TWO RECOGNIZERS</text>
+<text x="43" y="98" font-size="38" fill="#132336" font-weight="700" text-anchor="start">wo yao mai ...</text>
+<text x="310" y="95" font-size="23" fill="#455968" font-weight="400" text-anchor="start">I want to buy a ticket.</text>
+<text x="824" y="55" font-size="15" fill="#087461" font-weight="700" text-anchor="middle">TARGET</text>
+<text x="824" y="96" font-size="35" fill="#087461" font-weight="700" text-anchor="middle">piao</text>
+<text x="83" y="153" font-size="18" fill="#455968" font-weight="700" text-anchor="middle">Letters</text>
+<text x="195" y="153" font-size="18" fill="#455968" font-weight="700" text-anchor="middle">Syllables</text>
+<text x="345" y="153" font-size="18" fill="#aa4117" font-weight="700" text-anchor="middle">1st</text>
+<text x="493" y="153" font-size="18" fill="#455968" font-weight="700" text-anchor="middle">2nd</text>
+<text x="641" y="153" font-size="18" fill="#455968" font-weight="700" text-anchor="middle">3rd</text>
+<text x="824" y="153" font-size="18" fill="#455968" font-weight="700" text-anchor="middle">Target rank</text>
+<path d="M44 167H711 M760 167H886" stroke="#c9c8be"/>
+<text x="83" y="203" font-size="22" fill="#132336" font-weight="700" text-anchor="middle">1</text>
+<text x="195" y="203" font-size="22" fill="#132336" font-weight="700" text-anchor="middle">1</text>
+<text x="345" y="203" font-size="22" fill="#132336" font-weight="700" text-anchor="middle">biao</text>
+<text x="493" y="203" font-size="20" fill="#455968" font-weight="400" text-anchor="middle">–</text>
+<text x="641" y="203" font-size="20" fill="#455968" font-weight="400" text-anchor="middle">–</text>
+<text x="824" y="203" font-size="19" fill="#455968" font-weight="700" text-anchor="middle">Absent</text>
+<path d="M44 223H711 M760 223H886" stroke="#c9c8be"/>
+<text x="83" y="259" font-size="22" fill="#132336" font-weight="700" text-anchor="middle">2</text>
+<text x="195" y="259" font-size="22" fill="#132336" font-weight="700" text-anchor="middle">1</text>
+<rect x="293" y="232" width="104" height="38" rx="4" fill="#087461"/>
+<text x="345" y="259" font-size="22" fill="#fffaf0" font-weight="700" text-anchor="middle">piao</text>
+<text x="493" y="259" font-size="22" fill="#455968" font-weight="400" text-anchor="middle">biao</text>
+<text x="641" y="259" font-size="20" fill="#455968" font-weight="400" text-anchor="middle">–</text>
+<text x="824" y="259" font-size="19" fill="#087461" font-weight="700" text-anchor="middle">1 of 2</text>
+<path d="M44 279H711 M760 279H886" stroke="#c9c8be"/>
+<text x="83" y="315" font-size="22" fill="#132336" font-weight="700" text-anchor="middle">2</text>
+<text x="195" y="315" font-size="22" fill="#132336" font-weight="700" text-anchor="middle">2</text>
+<text x="345" y="315" font-size="22" fill="#132336" font-weight="700" text-anchor="middle">gao</text>
+<rect x="441" y="288" width="104" height="38" rx="4" fill="#087461"/>
+<text x="493" y="315" font-size="22" fill="#fffaf0" font-weight="700" text-anchor="middle">piao</text>
+<text x="641" y="315" font-size="22" fill="#455968" font-weight="400" text-anchor="middle">biao</text>
+<text x="824" y="315" font-size="19" fill="#087461" font-weight="700" text-anchor="middle">2 of 3</text>
+<path d="M44 335H711 M760 335H886" stroke="#c9c8be"/>
+<text x="83" y="371" font-size="22" fill="#132336" font-weight="700" text-anchor="middle">5</text>
+<text x="195" y="371" font-size="22" fill="#132336" font-weight="700" text-anchor="middle">5</text>
+<text x="345" y="371" font-size="22" fill="#132336" font-weight="700" text-anchor="middle">diao</text>
+<text x="493" y="371" font-size="22" fill="#455968" font-weight="400" text-anchor="middle">gao</text>
+<rect x="589" y="344" width="104" height="38" rx="4" fill="#087461"/>
+<text x="641" y="371" font-size="22" fill="#fffaf0" font-weight="700" text-anchor="middle">piao</text>
+<text x="824" y="371" font-size="19" fill="#087461" font-weight="700" text-anchor="middle">3 of 7</text>
+<text x="44" y="415" font-size="17" fill="#455968" font-weight="400" text-anchor="start">Input limits on the left. The middle shows up to three context choices.</text>
+<text x="824" y="415" font-size="16" fill="#aa4117" font-weight="700" text-anchor="middle">01   /   04</text>
+</g></svg>

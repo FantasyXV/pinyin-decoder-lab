@@ -1,0 +1,78 @@
+{
+  "ticket": {
+    "letters": [
+      "wo yao mai biao",
+      "wo yao mai piao",
+      "wo rao mai biao",
+      "wo yao mei biao",
+      "wo yaog mai biao"
+    ],
+    "syllables": [
+      "wo yao mai biao",
+      "wo yao mai gao",
+      "wo yao mai tiao",
+      "wo yao mai diao",
+      "wo yao mai piao"
+    ],
+    "log2": {
+      "wo rao mai biao": [-6.27147, -23.299182, -12.538819, -9.359163],
+      "wo yao mai biao": [-6.27147, -7.518335, -11.616409, -13.150576],
+      "wo yao mai diao": [-6.27147, -7.518335, -11.616409, -9.816389],
+      "wo yao mai gao": [-6.27147, -7.518335, -11.616409, -11.818805],
+      "wo yao mai piao": [-6.27147, -7.518335, -11.616409, -12.15875],
+      "wo yao mai tiao": [-6.27147, -7.518335, -11.616409, -18.02923],
+      "wo yao mei biao": [-6.27147, -7.518335, -12.504068, -14.135052]
+    }
+  },
+  "mandarin": {
+    "letters": [
+      "wo xiang xue zong wen",
+      "wo xiang xue zon wen"
+    ],
+    "syllables": [
+      "wo xiang xue zong wen",
+      "wo xiang xue zhong wen",
+      "wo xiang xue song wen"
+    ],
+    "log2": {
+      "wo xiang xue song wen": [-6.27147, -5.22402, -13.857464, -18.829492, -7.767173],
+      "wo xiang xue zhong wen": [-6.27147, -5.22402, -13.857464, -11.925035, -12.086698],
+      "wo xiang xue zong wen": [-6.27147, -5.22402, -13.857464, -18.506054, -14.19528]
+    }
+  },
+  "lunch": {
+    "letters": [
+      "wo xiang chi fang"
+    ],
+    "syllables": [
+      "wo xiang chi fang",
+      "wo xiang chi fan"
+    ],
+    "log2": {
+      "wo xiang chi fan": [-6.27147, -5.22402, -13.119689, -3.448294],
+      "wo xiang chi fang": [-6.27147, -5.22402, -13.119689, -10.85884]
+    }
+  },
+  "reading": {
+    "letters": [
+      "wo xiang kan su",
+      "wo xiang kan shu",
+      "wo xiang kan zu",
+      "wo xiang kan zhu"
+    ],
+    "syllables": [
+      "wo xiang kan su",
+      "wo xiang kan shu",
+      "wo xiang kan suo",
+      "wo xiang kan shui"
+    ],
+    "log2": {
+      "wo xiang kan shu": [-6.27147, -5.22402, -12.982964, -12.065841],
+      "wo xiang kan shui": [-6.27147, -5.22402, -12.982964, -12.486617],
+      "wo xiang kan su": [-6.27147, -5.22402, -12.982964, -18.248836],
+      "wo xiang kan suo": [-6.27147, -5.22402, -12.982964, -18.006266],
+      "wo xiang kan zhu": [-6.27147, -5.22402, -12.982964, -14.090749],
+      "wo xiang kan zu": [-6.27147, -5.22402, -12.982964, -12.487116]
+    }
+  }
+}
