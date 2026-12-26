@@ -8,7 +8,9 @@
 
 在這段合成語音中，兩套模型的第一名都是 `biao`。正確的 `piao` 在字母模型排第二，在音節模型排第五。當候選只有這兩種讀法，語言模型會選 `piao`。放進所有有效的候選，第一名卻變成 `diao`。拼音沒有標聲調時，`wo yao mai diao` 也能讀成「我要賣掉」。
 
-![兩套模型各取第一名時找不到 piao。字母取前二、音節取第一時，piao 得到第一名。兩邊各取前二後，它降到第二名。加入完整候選後，它降到第三名。](docs/ticket.svg)
+[![兩套模型各取第一名時找不到 piao。字母取前二、音節取第一時，piao 得到第一名。兩邊各取前二後，它降到第二名。加入完整候選後，它降到第三名。](docs/ticket.svg)](https://fantasyxv.github.io/zh/projects/chinese-pronunciation-master/?phrase=ticket&letters=2&syllables=1#decoder)
+
+[先保留兩個字母候選和一個音節候選](https://fantasyxv.github.io/zh/projects/chinese-pronunciation-master/?phrase=ticket&letters=2&syllables=1#decoder)，再把音節候選加到 2 個，看看第一名變成什麼。[對照 Python 執行結果](https://fantasyxv.github.io/zh/code/#pinyin)。
 
 ## 自己動手試
 

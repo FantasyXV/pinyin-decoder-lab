@@ -8,7 +8,9 @@ When a Mandarin learner says *biao* where they meant *piao*, a tutor needs to re
 
 Try changing how many guesses reach the language model. Give it just two paths and it picks *piao*. Give it the full lists and it prefers *diao*. Without tones, **wo yao mai diao** can be read as 我要賣掉, “I want to sell it.”
 
-![The target piao is missing with one guess each. Two letter guesses and one syllable guess put it first. At two each it falls to second. With both full lists it falls to third.](docs/ticket.svg)
+[![The target piao is missing with one guess each. Two letter guesses and one syllable guess put it first. At two each it falls to second. With both full lists it falls to third.](docs/ticket.svg)](https://fantasyxv.github.io/projects/chinese-pronunciation-master/?phrase=ticket&letters=2&syllables=1#decoder)
+
+[Start with two letter paths and one syllable path](https://fantasyxv.github.io/projects/chinese-pronunciation-master/?phrase=ticket&letters=2&syllables=1#decoder). Raise **Syllables** to 2 and watch which word wins. [Compare the Python outputs](https://fantasyxv.github.io/code/#pinyin).
 
 ## Reproduce the change
 
